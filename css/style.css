@@ -1,0 +1,179 @@
+*
+    {box-sizing:border-box;}
+
+body 
+    {
+        margin: 0;
+        font-family: arial;
+    }
+
+.header
+    {
+        overflow: hidden;
+        background-color: teal;
+        padding: 20px 20px;
+    }
+
+.header a
+    {
+        float: left;
+        text-align: center;
+        padding: 15px;
+        text-decoration: none;
+        color: black;
+        font-size: 18pt;
+        line-height: 25px;
+        border-radius: 5px;
+    }
+
+.header a:hover
+    {
+        background-color: blue;
+        color: hotpink;
+    }
+
+.header-right
+    {
+        float:right;
+    }
+
+h1 
+    {
+    font-size: 32pt;
+    color: yellow;
+    font-family: Tahoma;
+    }
+div.hijau
+    {
+    color: green;
+    font-family: Tahoma;
+    margin-left: 50px;
+    }
+
+/* boxes */
+
+.box-a
+    {
+        width: 20%;
+        height: 300px;
+        background-color:darkgray;
+        float: left;
+        text-align: center;
+    }
+
+.box-b
+    {
+        width: 20%;
+        height: 300px;
+        background-color:gold;
+        float: left;
+        text-align:center;
+    }
+
+.box-c
+    {
+        width: 20%;
+        height: 300px;
+        background-color:crimson;
+        float: left;
+        text-align: center;
+    }
+
+.box-d
+    {
+        width: 20%;
+        height: 300px;
+        background-color:darkorange;
+        float: left;
+        text-align: center;
+    }
+
+.box-e
+    {
+        width: 20%;
+        height: 300px;
+        background-color:cornflowerblue;
+        float: left;
+        text-align: center;
+    }
+
+.box-f
+    {
+        width: 20%;
+        height: 300px;
+        background-color:darkolivegreen;
+        float:left;
+        text-align:center;
+    }
+
+.box-g
+    {
+        width: 20%;
+        height: 300px;
+        background-color:deeppink;
+        float:left;
+        text-align:center;
+    }
+
+.box-h
+    {
+        width: 20%;
+        height: 300px;
+        background-color:darkturquoise;
+        float:left;
+        text-align:center;
+    }
+
+.box-i
+    {
+        width: 20%;
+        height: 300px;
+        background-color:salmon;
+        float:left;
+        text-align:center;
+    }
+
+.box-j
+    {
+        width: 20%;
+        height: 300px;
+        background-color:yellow;
+        float:left;
+        text-align:center;
+    }
+
+table,tr,td
+    {
+    border-collapse: collapse;
+    border: 3px solid black;
+    padding: 10px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+th
+    {
+    border-collapse: collapse;
+    border: 3px solid black;
+    background-color: aqua;
+    padding: 5px;
+    }
+tr
+    {
+        background-color:bisque;
+    }
+.table-holder
+    {
+        margin: auto;
+        width: 50%;
+        padding-top: 50px;
+    }
+
+tr:nth-child(even)
+    {
+        background-color:beige;
+    }
+
+tr:hover
+    {
+        background-color: gold;
+    }
